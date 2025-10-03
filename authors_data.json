@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "name": "Dewi Lestari",
+        "country": "Indonesia"
+    },
+    {
+        "id": 2,
+        "name": "Andi Wijaya",
+        "country": "Indonesia"
+    },
+    {
+        "id": 3,
+        "name": "Rina Sari",
+        "country": "Singapore"
+    },
+    {
+        "id": 4,
+        "name": "Hatsune Miku",
+        "country": "Jepang"
+    }
+]
